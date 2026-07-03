@@ -1,0 +1,70 @@
+/*
+ * Copyright (c) 2026 Girish. All rights reserved.
+ * Licensed under the MIT License. See LICENSE file in the project root for details.
+ */
+
+/**
+=========================================================
+* Analytics Dashboard - v2.2.0
+=========================================================
+
+* Product Page: https://www.creative-tim.com/product/analytics-dashboard
+* Copyright 2023 Girish (https://www.creative-tim.com)
+
+Coded by www.creative-tim.com
+
+ =========================================================
+
+* The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+*/
+
+// Analytics Dashboard base styles
+import colors from "assets/theme/base/colors";
+import borders from "assets/theme/base/borders";
+import boxShadows from "assets/theme/base/boxShadows";
+
+// Analytics Dashboard helper functions
+import pxToRem from "assets/theme/functions/pxToRem";
+
+const { grey, white } = colors;
+const { borderRadius } = borders;
+const { tabsBoxShadow } = boxShadows;
+
+const tabs = {
+  styleOverrides: {
+    root: {
+      position: "relative",
+      backgroundColor: grey[100],
+      borderRadius: borderRadius.xl,
+      minHeight: "unset",
+      padding: pxToRem(4),
+    },
+
+    flexContainer: {
+      height: "100%",
+      position: "relative",
+      zIndex: 10,
+    },
+
+    fixed: {
+      overflow: "unset !important",
+      overflowX: "unset !important",
+    },
+
+    vertical: {
+      "& .MuiTabs-indicator": {
+        width: "100%",
+      },
+    },
+
+    indicator: {
+      height: "100%",
+      borderRadius: borderRadius.lg,
+      backgroundColor: white.main,
+      boxShadow: tabsBoxShadow.indicator,
+      transition: "all 500ms ease",
+    },
+  },
+};
+
+export default tabs;
